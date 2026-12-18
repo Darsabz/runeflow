@@ -1,5 +1,23 @@
 # RuneFlow
 
+## Creator and technical whitepaper
+
+RuneFlow was created by **Dariush Sabzevari**.
+
+**RuneFlow: Visual Anchors for Programmable Desktop Automation** (technical whitepaper, version 2, December 18, 2026) describes the product's visual anchors, workflow representation, configurable timing, loops, model-assisted localization, and generated artifacts.
+
+- [Read the paper (PDF)](docs/RuneFlow_Technical_Whitepaper_v2.pdf)
+- [Read the editable Markdown edition](docs/RuneFlow_Technical_Whitepaper_v2.md)
+- [Publication page and citation](https://runeflow.ai/whitepaper.html)
+- [Citation metadata](CITATION.cff)
+
+### Suggested citation
+
+Sabzevari, Dariush. (2026). *RuneFlow: Visual Anchors for Programmable Desktop Automation* (Version 2). RuneFlow. https://runeflow.ai/whitepaper.html
+
+The initial core commit is dated [March 31, 2026](https://github.com/Darsabz/runeflow/commit/0145cac4b203cbe290e2c4c8e2a64415b2db5037). The December whitepaper is a new edition; the original implementation and [short architecture paper](https://github.com/Darsabz/runeflow/blob/0145cac4b203cbe290e2c4c8e2a64415b2db5037/docs/runeflow_whitepaper.md) remain available in that commit.
+
+
 RuneFlow is an open-source AI that can control your computer.
 
 • Click buttons  

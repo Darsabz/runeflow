@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use RuneFlow or describe its architecture, please cite Dariush Sabzevari and the technical whitepaper below."
+type: software
+title: "RuneFlow"
+authors:
+  - family-names: "Sabzevari"
+    given-names: "Dariush"
+    affiliation: "RuneFlow"
+repository-code: "https://github.com/Darsabz/runeflow"
+url: "https://runeflow.ai"
+preferred-citation:
+  type: report
+  title: "RuneFlow: Visual Anchors for Programmable Desktop Automation"
+  authors:
+    - family-names: "Sabzevari"
+      given-names: "Dariush"
+      affiliation: "RuneFlow"
+  institution:
+    name: "RuneFlow"
+  year: 2026
+  month: 12
+  version: "2"
+  url: "https://runeflow.ai/whitepaper.html"
